@@ -1,0 +1,8 @@
+vel_smoother_node:
+  ros__parameters:
+    max_acceleration_linear: 0.3
+    max_deceleration_linear: 0.5
+    max_acceleration_angular: 1.0
+    max_deceleration_angular: 1.0
+    control_rate: 20.0
+    timeout: 0.5
